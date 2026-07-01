@@ -1,0 +1,1 @@
+import{j as t}from"./index-B_4CgSBE.js";const a="/assets/award-horizontal-DFj06O8A.webp",r=()=>{const o={width:"100%",aspectRatio:"16 / 9",backgroundImage:`url(${a})`,backgroundSize:"contain",backgroundPosition:"center",backgroundRepeat:"no-repeat",backgroundColor:"#50000000"};return t.jsx("section",{style:o})};export{r as default};
